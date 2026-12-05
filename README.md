@@ -2,7 +2,7 @@
 
 Pesquisa de apoio sobre redes sociais e fóruns (LinkedIn, Reddit, X/Twitter, canais públicos) como fontes não estruturadas de inteligência, suas limitações (câmaras de eco, fazendas de bots, desinformação, amostragem enviesada) e os impactos para tomadores de decisão.
 
-Pesquisa compilada em 5 de dezembro de 2026. Atenção: algumas páginas exibem datas de indexação recentes, mas os fatos citados podem ser de 2023 a 2025. Use as datas indicadas no texto de cada matéria.
+Pesquisa compilada em 5 de dezembro de 2026. A lista completa de todos os links está em [LINKS.md](LINKS.md). Atenção: algumas páginas exibem datas de indexação recentes, mas os fatos citados podem ser de 2023 a 2025. Use as datas indicadas no texto de cada matéria.
 
 ---
 
